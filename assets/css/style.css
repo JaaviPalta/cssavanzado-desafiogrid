@@ -1,0 +1,92 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Courier New', Courier, monospace;
+    background-color: #dacef4;
+    background-size: cover;
+}
+
+.header {
+    grid-area: header;
+    text-align: center;
+    background-color: #8b76b9;
+}
+
+.menulateral {
+    grid-area: menulateral;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    margin: 25px;
+}
+
+.menulateral p {
+    text-align: start;
+    margin: 5px 0;
+    font-size: 20px;
+    color: black;
+    text-align: left;
+}
+
+.productos {
+    grid-area: productos;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+    padding: 20px;
+}
+
+.canciones {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #e8e3f3;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+}
+
+.titulo {
+    font-weight: bold;
+}
+
+ .canciones img {
+    width: 100%;        
+    height: auto;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.precio {
+    font-weight:initial;
+}
+
+button {
+    height: 40px;
+    width: 150px;
+    border-radius: 5px;
+    background-color: #8b76b9;
+    color: white;  
+    border-color: #6f2e84;
+}
+
+button:hover {
+    background-color: #4d377e;
+}
+
+.footer {
+    grid-area: footer;
+    text-align: center;
+    background-color: #8b76b9;
+}
+
+.grid-container {
+    display: grid;
+    grid-template-areas: 
+    'header header header'
+    'menulateral productos productos'
+    'footer footer footer';
+    grid-template-columns: 15% 85%;
+}
